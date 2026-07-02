@@ -2,6 +2,8 @@
 
 *Readout-visible sector coherence controls active-gradient degradation in noisy equivariant quantum neural networks*, by H. Ugail and N. Howard
 
+Ugail H, Howard N. A coherence law for trainability in noisy equivariant quantum neural networks. arXiv:2606.30688, 2026. https://doi.org/10.48550/arXiv.2606.30688
+
 Symmetry is widely used to structure quantum neural networks against barren plateaus, but a symmetry-preserving circuit is not automatically protected against noise. A channel can commute with the symmetry and still erase the quantum information that carries the gradient. The deployment question is therefore not whether the noise respects the symmetry, but whether it contracts the specific intra-sector coherence mode that the readout actually responds to.
 
 **This repository is a reproducible toolkit that studies how Markovian noise degrades the parameter gradients of a fixed-state U(1)-equivariant brickwork circuit, and identifies the readout-visible aligned sector-coherence rate as the operator-level quantity that controls that degradation.** Every result is produced by a single density-matrix pipeline at fixed circuit geometry, with the noiseless and noisy gradient second moments evaluated under common random numbers so that any measured degradation reflects the physics rather than a sampling artefact. The central response variable is the relative gradient degradation, read against the operator-level coherence-contraction rate of each channel.
@@ -93,6 +95,9 @@ The clean scalar law is a single-excitation-sector result for the restricted-iso
 If you use this toolkit or the precomputed result tables, please cite:
 
 > H. Ugail and N. Howard, *Readout-visible sector coherence controls active-gradient degradation in noisy equivariant quantum neural networks*, 2026, Under review.
+> Ugail H, Howard N. A coherence law for trainability in noisy equivariant quantum neural networks. arXiv:2606.30688, 2026. https://doi.org/10.48550/arXiv.2606.30688
+
+
 
 ## License
 
